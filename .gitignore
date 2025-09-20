@@ -1,0 +1,14 @@
+# CLion / JetBrains
+.idea/
+
+# CMake/CLion build dirs
+cmake-build-*/
+build/
+
+# OS files
+.DS_Store
+
+# Compiled binaries
+*.o
+*.obj
+*.exe
